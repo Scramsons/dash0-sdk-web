@@ -51,13 +51,7 @@ import { init } from "@dash0/sdk-web";
 
 init({
   serviceName: "my-website",
-  endpoint: {
-    // Replace this with the endpoint URL for your Dash0 region, that you retrieved earlier in "prerequisites"
-    url: "{OTLP via HTTP endpoint}",
-    // Replace this with your auth token you retrieved earlier in "prerequisites"
-    // Ideally, you will inject the value at build time in order not commit the token to git,
-    // even if its effectively public in the HTML you ship to the end user's browser
-    authToken: "{authToken}",
+  endpoint:
   },
 });
 ```
